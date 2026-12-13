@@ -62,4 +62,4 @@ I work with Java 21 and Spring Boot to build RESTful services, implement authent
 
 ---
 
-*Building, breaking, debugging, and learning — for solid foundatations.*
+*Building, breaking, debugging, and learning — for solid foundations.*
